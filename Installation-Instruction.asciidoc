@@ -1,0 +1,22 @@
+= Installation Instructions
+
+== Ubuntu
+
+Installation instructions for Ubuntu 10.10 they should work with little to no modification on previous versions.
+Install needed packages:
+
+           $ sudo apt-get install libavahi-compat-libdnssd1 git-core
+
+           $ sudo apt-get install python-setuptools 
+
+Once those packages are installed we will install the supporting libraries for python to be able to run the script:
+
+         $ sudo easy_install netaddr
+
+         $ sudo easy_install dnspython
+
+         $ sudo easy_install pybonjour
+
+Navigate to the folder you want to install the DNSRecon script and run the following command to download the script and files:
+
+         $ git clone git://github.com/darkoperator/dnsrecon.git
