@@ -47,6 +47,27 @@ After it is installed, next step is to link all the necessary libraries and chec
          # /sbin/ldconfig -v 
          # env python -V
 
+Once it has been confirmed that the version of Python being showed is 2.7 the next step is to install easy install on the machine to be able to manage the Python libraries:
+
+         # http://pypi.python.org/packages/2.7/s/setuptools/setuptools-0.6c11-py2.7.egg#md5=fe1f997bc722265116870bc7919059ea
+         # sh setuptools-0.6c11-py2.7.egg --prefix=/opt/python2.7
+         # ln -s /opt/python2.7/bin/easy_install  /usr/local/bin/easy_install
+
+The next step is to use easy_install to install the latest versions of the necessary libraries for the script:
+
+        # easy_install pybonjour
+        # easy_install netaddr
+        # easy_install dnspython
+
+Once the libraries are install the next step is to install git so as to download the latest version of the script and keep it updated, since we will be using an alternate repository for the packages we have to remove the default version of subversion so as to eliminate any conflicts and we can install git:
+
+        # yum erase subversion
+        # rpm -ivh http://repo.webtatic.com/yum/centos/5/`uname -i`/webtatic-release-5-1.noarch.rpm
+        # yum install --enablerepo=webtatic git-all
+
+Use Git to mirror the script project:
+
+        # git clone git://github.com/darkoperator/dnsrecon.git
 
 
 
