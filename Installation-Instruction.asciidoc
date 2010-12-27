@@ -21,6 +21,10 @@ Navigate to the folder you want to install the DNSRecon script and run the follo
 
          $ git clone git://github.com/darkoperator/dnsrecon.git
 
+To keep the script and associated files updated just navigate into the dnsrecon folder and run:
+
+        # git pull
+
 == CentOS
 
 CentOS is the open source version of Red Hat Enterprise Linux and as any enterprise product their main focus is for stability than to have the latest version of the packages out there. Since we will need a version of python 2.5 or above we will have to install Python and configure it to be in parallel with the current version included with the distribution (2.4). Let start by changing to the root account:
@@ -59,15 +63,16 @@ The next step is to use easy_install to install the latest versions of the neces
         # easy_install netaddr
         # easy_install dnspython
 
-Once the libraries are install the next step is to install git so as to download the latest version of the script and keep it updated, since we will be using an alternate repository for the packages we have to remove the default version of subversion so as to eliminate any conflicts and we can install git:
+Once the libraries are install the next step is to install git so as to download the latest version of the script and keep it updated, since we will be using an alternate repository for the packages:
 
-        # yum erase subversion
         # rpm -ivh http://repo.webtatic.com/yum/centos/5/`uname -i`/webtatic-release-5-1.noarch.rpm
-        # yum install --enablerepo=webtatic git-all
+        # yum install --enablerepo=webtatic git
 
 Use Git to mirror the script project:
 
         # git clone git://github.com/darkoperator/dnsrecon.git
 
+To keep the script and associated files updated just navigate into the dnsrecon folder and run:
 
+        # git pull
 
