@@ -6,6 +6,7 @@ Installation instructions for Ubuntu 10.10 they should work with little to no mo
 Install needed packages, for Backtrack you only need to install git-core:
 
            $ sudo apt-get install libavahi-compat-libdnssd1 git-core
+
            $ sudo apt-get install python-setuptools 
 
 Once those packages are installed we will install the supporting libraries for python to be able to run the script:
