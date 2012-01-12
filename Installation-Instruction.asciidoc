@@ -6,16 +6,12 @@ Installation instructions for Ubuntu 10.10 they should work with little to no mo
 Install needed packages, for Backtrack you only need to install git-core:
 
            $ sudo apt-get install libavahi-compat-libdnssd1 git-core
-
            $ sudo apt-get install python-setuptools 
 
 Once those packages are installed we will install the supporting libraries for python to be able to run the script:
 
          $ sudo easy_install netaddr
-
          $ sudo easy_install dnspython
-
-         $ sudo easy_install pybonjour
 
 Navigate to the folder you want to install the DNSRecon script and run the following command to download the script and files:
 
@@ -23,11 +19,11 @@ Navigate to the folder you want to install the DNSRecon script and run the follo
 
 To keep the script and associated files updated just navigate into the dnsrecon folder and run:
 
-        # git pull
+        $ git pull
 
 == CentOS
 
-CentOS is the open source version of Red Hat Enterprise Linux and as any enterprise product their main focus is for stability than to have the latest version of the packages out there. Since we will need a version of python 2.5 or above we will have to install Python and configure it to be in parallel with the current version included with the distribution (2.4). Let start by changing to the root account:
+CentOS 5 .x is the open source version of Red Hat Enterprise Linux and as any enterprise product their main focus is for stability than to have the latest version of the packages out there. Since we will need a version of python 2.5 or above we will have to install Python and configure it to be in parallel with the current version included with the distribution (2.4). Let start by changing to the root account:
 
          $ su -
 
@@ -59,7 +55,6 @@ Once it has been confirmed that the version of Python being showed is 2.7 the ne
 
 The next step is to use easy_install to install the latest versions of the necessary libraries for the script:
 
-        # easy_install pybonjour
         # easy_install netaddr
         # easy_install dnspython
 
