@@ -12,6 +12,7 @@ Install needed packages, for Backtrack you only need to install git-core:
 Once those packages are installed we will install the supporting libraries for python to be able to run the script:
 
          $ sudo easy_install netaddr
+
          $ sudo easy_install dnspython
 
 Navigate to the folder you want to install the DNSRecon script and run the following command to download the script and files:
