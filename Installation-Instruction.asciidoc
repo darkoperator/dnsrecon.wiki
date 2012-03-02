@@ -73,3 +73,18 @@ To keep the script and associated files updated just navigate into the dnsrecon 
 
         # git pull
 
+== Fedora
+
+Requirements installed with:
+
+           $ sudo yum install python-dns python-netaddr
+
+Navigate to the folder you want to install the DNSRecon script and run the following command to download the script and files:
+
+         $ git clone git://github.com/darkoperator/dnsrecon.git
+
+To keep the script and associated files updated just navigate into the dnsrecon folder and run:
+
+        $ git pull
+
+Tested on Fedora 16.
