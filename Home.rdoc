@@ -9,4 +9,4 @@ DNSRecon is a Python port of a Ruby script that I wrote to learn the language an
 * Check a DNS Server Cached records for A, AAAA and CNAME Records provided a list of host records in a text file to check.
 * Enumerate Common mDNS records in the Local Network
 * Enumerate Hosts and Subdomains using Google
-To test the initial version of this script please follow the [[Installation Instruction]]
+To test the initial version of this script please follow the [[Installation Instructions]]
